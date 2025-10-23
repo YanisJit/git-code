@@ -1,0 +1,6 @@
+valeur1= input ("choississez la valeur")
+valeur2= input ("choississez la valeur")
+if valeur1==valeur2:
+    print("valeur1 est egale a valeur2")
+else : 
+    print ("les deux ne sont pas egales")

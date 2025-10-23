@@ -1,0 +1,8 @@
+chaine = "abcdefghijklmnopqrstuvwxyz" * 10
+longueur = len(chaine)
+n = int( (-1 + (1 + 8 * longueur)) **0.5 / 2)
+indice = 0 
+for i in range(1, n + 1):
+    ligne = chaine [indice : indice + i]
+    print(ligne)
+    indice += i 
